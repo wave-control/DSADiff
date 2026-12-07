@@ -10,7 +10,5 @@ __pycache__/
 
 # Experiment outputs
 out/
-gen/
-*.pt
 *.pbz2
 *_dsa_stats.pkl
